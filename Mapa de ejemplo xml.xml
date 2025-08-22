@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Nombre del mapa</name>
+	<gx:CascadingStyle kml:id="__managed_style_065B6149253A07ED14B3">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1A0BB019053A07ED14AE">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0DA2BFB8DB3A07ED14AE">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1A0BB019053A07ED14AE</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_065B6149253A07ED14B3</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="0D6B51FB923A07ED1493">
+		<name>Carpeta de ejemplo 1</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_0DA2BFB8DB3A07ED14AE</styleUrl>
+		<Placemark id="071F7AAAF83A07EDD791">
+			<name>Punto de ejemplo</name>
+			<LookAt>
+				<longitude>-70.72445509715342</longitude>
+				<latitude>-33.33364974369138</latitude>
+				<altitude>575.6570960593674</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30</gx:fovy>
+				<range>108257.6907842606</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0DA2BFB8DB3A07ED14AE</styleUrl>
+			<Point>
+				<coordinates>-70.67107709011214,-33.45273697138236,609.5077794785351</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0FBA9CD56A3A07ED4463">
+		<name>Carpeta de ejemplo 2</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_0DA2BFB8DB3A07ED14AE</styleUrl>
+	</Folder>
+</Document>
+</kml>
